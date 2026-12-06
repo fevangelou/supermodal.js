@@ -14,8 +14,7 @@
 
 ## 1.0.0 (2026-11-18)
 
-First release. SuperModal.js started as the image modal of Simple Image Gallery Pro (a Joomla extension by JoomlaWorks)
-and is now a project of its own.
+First release.
 
 - Galleries from plain links (`data-supermodal`, as a group name or JSON), single images, data-only items
   (`data-supermodal-item`), per-gallery options in the markup

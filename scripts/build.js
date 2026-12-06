@@ -9,7 +9,7 @@ const root = path.join(__dirname, '..');
 const { version } = require(path.join(root, 'package.json'));
 const LIMITS = { js: 14336, css: 5120 }; // gzipped bytes
 
-const banner = (kind) => `/*! SuperModal.js v${version}${kind === 'css' ? ' (styles)' : ''} | MIT License | (c) 2026 JoomlaWorks Ltd. | https://github.com/fevangelou/supermodal.js */`;
+const banner = (kind) => `/*! SuperModal.js v${version}${kind === 'css' ? ' (styles)' : ''} | MIT License | (c) 2026 Nuevvo | https://github.com/fevangelou/supermodal.js */`;
 
 let failed = false;
 for (const kind of ['js', 'css']) {

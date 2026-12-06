@@ -3,7 +3,7 @@
 A dependency-free image modal (lightbox) for the web: galleries, zoom, swipe, a slideshow and a grid view for the
 images on your page. 10 KB of JavaScript and 2.4 KB of CSS, gzipped. MIT licensed.
 
-**Demo and documentation: https://fevangelou.github.io/supermodal.js/**
+**Demo and documentation: https://supermodal.nuevvo.com/**
 
 - Galleries from plain links, with a thumbnail strip and a grid view
 - Galleries from images you can't add markup to (a CMS post's, say), with one line of JavaScript
@@ -16,16 +16,13 @@ images on your page. 10 KB of JavaScript and 2.4 KB of CSS, gzipped. MIT license
 - A small JavaScript API, events, and CSS variables for styling
 - Optional drop-in replacement for FancyBox, Lightbox2, prettyPhoto, Colorbox and other lightboxes
 
-It started as the image modal of Simple Image Gallery Pro,
-a Joomla extension by [JoomlaWorks](https://www.joomlaworks.net).
-
 ## Install
 
 Load the two files. Every release stays at its own address; `dist/latest/` always has the newest one.
 
 ```html
-<link rel="stylesheet" href="https://fevangelou.github.io/supermodal.js/dist/1.1.0/supermodal.min.css">
-<script src="https://fevangelou.github.io/supermodal.js/dist/1.1.0/supermodal.min.js" defer></script>
+<link rel="stylesheet" href="https://supermodal.nuevvo.com/dist/1.1.0/supermodal.min.css">
+<script src="https://supermodal.nuevvo.com/dist/1.1.0/supermodal.min.js" defer></script>
 ```
 
 Or copy `supermodal.min.js` and `supermodal.min.css` from [`dist/`](dist/) to your site. The readable sources are in
@@ -187,4 +184,4 @@ Icons: [Bootstrap Icons](https://icons.getbootstrap.com/) (MIT). Demo photos: CC
 
 ## License
 
-[MIT](LICENSE), © 2026 JoomlaWorks Ltd.
+[MIT](LICENSE), © 2026 [Nuevvo](https://nuevvo.com).

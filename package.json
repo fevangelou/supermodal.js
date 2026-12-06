@@ -20,12 +20,12 @@
     "vanilla",
     "dialog"
   ],
-  "homepage": "https://fevangelou.github.io/supermodal.js/",
+  "homepage": "https://supermodal.nuevvo.com/",
   "repository": {
     "type": "git",
     "url": "https://github.com/fevangelou/supermodal.js.git"
   },
-  "author": "JoomlaWorks Ltd. (https://www.joomlaworks.net)",
+  "author": "Nuevvo (https://nuevvo.com)",
   "license": "MIT",
   "devDependencies": {
     "esbuild": "0.28.2"

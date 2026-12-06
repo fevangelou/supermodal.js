@@ -63,6 +63,20 @@ pre {font:400 .875rem/1.6 "JetBrains Mono", ui-monospace, monospace;font-variant
 
 .top nav a {text-decoration:none;}
 
+.top nav:first-of-type {margin-left:auto;}
+
+.top .social {gap:14px;}
+
+.top .social a {display:inline-flex;color:inherit;opacity:.75;transition:opacity .2s;}
+
+.top .social a:hover, .top .social a:focus-visible {opacity:1;}
+
+@media (max-width: 760px) {
+    .top .social {order:1;margin-left:auto;}
+
+    .top nav:first-of-type {order:2;flex-basis:100%;margin-left:0;}
+}
+
 /* Hero */
 .hero {padding-top:clamp(24px, 6vw, 72px);}
 
