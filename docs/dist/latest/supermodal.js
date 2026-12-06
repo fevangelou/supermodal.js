@@ -1,7 +1,7 @@
 /*!
- * SuperModal.js v1.1.0 - a dependency-free image modal (lightbox)
- * https://github.com/fevangelou/supermodal.js
- * Copyright (c) 2026 JoomlaWorks Ltd. Released under the MIT License.
+ * SuperModal.js v1.1.1 - a dependency-free image modal (lightbox)
+ * https://supermodal.nuevvo.com/ (source: https://github.com/fevangelou/supermodal.js)
+ * Copyright (c) 2026 Nuevvo. Released under the MIT License.
  * Icons: Bootstrap Icons (https://icons.getbootstrap.com/), MIT License.
  */
 (function (window, document) {

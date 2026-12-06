@@ -21,8 +21,8 @@ images on your page. 10 KB of JavaScript and 2.4 KB of CSS, gzipped. MIT license
 Load the two files. Every release stays at its own address; `dist/latest/` always has the newest one.
 
 ```html
-<link rel="stylesheet" href="https://supermodal.nuevvo.com/dist/1.1.0/supermodal.min.css">
-<script src="https://supermodal.nuevvo.com/dist/1.1.0/supermodal.min.js" defer></script>
+<link rel="stylesheet" href="https://supermodal.nuevvo.com/dist/1.1.1/supermodal.min.css">
+<script src="https://supermodal.nuevvo.com/dist/1.1.1/supermodal.min.js" defer></script>
 ```
 
 Or copy `supermodal.min.js` and `supermodal.min.css` from [`dist/`](dist/) to your site. The readable sources are in

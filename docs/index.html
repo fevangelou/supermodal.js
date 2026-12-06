@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=JetBrains+Mono&display=swap">
-<link rel="stylesheet" href="dist/1.1.0/supermodal.min.css">
+<link rel="stylesheet" href="dist/1.1.1/supermodal.min.css">
 <link rel="stylesheet" href="assets/site.css">
 <script>
 // "Loading the script later" demo: queued before SuperModal exists, run once it has loaded
@@ -24,7 +24,7 @@ window.__queuedAt = performance.now();
   }
 });
 </script>
-<script src="dist/1.1.0/supermodal.min.js" defer></script>
+<script src="dist/1.1.1/supermodal.min.js" defer></script>
 <script src="assets/site.js" defer></script>
 </head>
 <body>
@@ -50,7 +50,7 @@ window.__queuedAt = performance.now();
     <p class="lede">Galleries, zoom, swipe, a slideshow and a grid view for the images on your page. No dependencies, 10 KB of JavaScript gzipped.</p>
     <div class="actions">
       <button class="btn btn--solid" type="button" data-demo="open-sheet">Open the gallery</button>
-      <a class="btn" href="#install">Get v1.1.0</a>
+      <a class="btn" href="#install">Get v1.1.1</a>
     </div>
   </div>
 
@@ -298,9 +298,9 @@ parent.SuperModal.close();</code></pre></div>
 
   <section class="wrap" id="install" aria-labelledby="install-title">
     <h2 id="install-title">Install</h2>
-    <p class="intro">Two files, no build step. Every release keeps its own address, so a page that loads <code>dist/1.1.0/</code> never changes under you; <code>dist/latest/</code> always has the newest release.</p>
-<div class="code"><pre><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;https://supermodal.nuevvo.com/dist/1.1.0/supermodal.min.css&quot;&gt;
-&lt;script src=&quot;https://supermodal.nuevvo.com/dist/1.1.0/supermodal.min.js&quot; defer&gt;&lt;/script&gt;</code></pre></div>
+    <p class="intro">Two files, no build step. Every release keeps its own address, so a page that loads <code>dist/1.1.1/</code> never changes under you; <code>dist/latest/</code> always has the newest release.</p>
+<div class="code"><pre><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;https://supermodal.nuevvo.com/dist/1.1.1/supermodal.min.css&quot;&gt;
+&lt;script src=&quot;https://supermodal.nuevvo.com/dist/1.1.1/supermodal.min.js&quot; defer&gt;&lt;/script&gt;</code></pre></div>
     <p>Or download <code>supermodal.min.js</code> and <code>supermodal.min.css</code> from the <a href="https://github.com/fevangelou/supermodal.js/tree/main/dist">dist folder on GitHub</a> and host them yourself. The readable sources are next to them.</p>
     <p>Then add <code>data-supermodal</code> to the links of your images. Use the same name for the links of one gallery:</p>
 <div class="code"><pre><code>&lt;a href=&quot;photos/beach.jpg&quot; data-supermodal=&quot;holiday&quot;
@@ -425,7 +425,14 @@ parent.SuperModal.close();</code></pre></div>
     <p class="intro">Every release, in short. Each one keeps its own address under <code>dist/</code>, and every change is listed in the <a href="https://github.com/fevangelou/supermodal.js/blob/main/CHANGELOG.md">full changelog on GitHub</a>.</p>
     <div class="news">
       <article class="rel">
-        <div class="when"><b>v1.1.0</b>November 24, 2026<br><span class="badge">latest</span></div>
+        <div class="when"><b>v1.1.1</b>December 7, 2026<br><span class="badge">latest</span></div>
+        <div>
+          <h3>A new home</h3>
+          <p>SuperModal.js is now a Nuevvo project, at <a href="https://supermodal.nuevvo.com/">supermodal.nuevvo.com</a>. Still MIT licensed, with no changes to the code. Links to the old address keep working.</p>
+        </div>
+      </article>
+      <article class="rel">
+        <div class="when"><b>v1.1.0</b>November 24, 2026</div>
         <div>
           <h3>Images without links</h3>
           <p>One line of JavaScript turns images you can't add markup to, like the images of a WordPress post, into a gallery: <code>SuperModal.bind()</code>.</p>
@@ -450,7 +457,7 @@ parent.SuperModal.close();</code></pre></div>
 </main>
 
 <footer class="wrap foot">
-  <p>SuperModal.js v1.1.0, MIT License. Made by <a href="https://nuevvo.com">Nuevvo</a>.</p>
+  <p>SuperModal.js v1.1.1, MIT License. Made by <a href="https://nuevvo.com">Nuevvo</a>.</p>
   <p>Photos: CC0, from the sample data of Joomla 3.x UTD (<a href="https://github.com/fevangelou/supermodal.js/blob/main/docs/images/CREDITS.md">credits</a>). Icons: Bootstrap Icons, MIT.</p>
 </footer>
 

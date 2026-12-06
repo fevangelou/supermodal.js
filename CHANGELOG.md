@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1 (2026-12-07)
+
+- SuperModal.js is now a Nuevvo project, at https://supermodal.nuevvo.com/. Still MIT licensed, with no changes to the
+  code. Links to the old address keep working.
+
 ## 1.1.0 (2026-11-24)
 
 - `SuperModal.bind(selectors, options)`: opens the modal for elements you can't add markup to, such as the images of a
