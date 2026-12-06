@@ -271,7 +271,7 @@ td p {margin:0;}
 /* Footer */
 .foot {margin-top:clamp(64px, 10vw, 120px);padding-top:28px;padding-bottom:48px;border-top:2px solid var(--ink);color:var(--muted);font-size:.95rem;}
 
-.foot p {margin:0 0 6px;}
+.foot p {max-width:none;margin:0 0 6px;}
 
 @media (prefers-reduced-motion: reduce) {
     .strip,
